@@ -6,7 +6,7 @@ public class Main {
 
         Scanner sc = new Scanner(System.in);
         Random random = new Random();
-
+ 
         int number = random.nextInt(100) + 1;
         int guess = 0;
         int attempts = 0;
